@@ -4,15 +4,15 @@
 
 ### About the Project
 
-Cat Feeder Go is an automatic cat feeder developed using an Arduino board. The system allows users to release cat food automatically by pressing a button to turn it on.
+Cat Feeder Go is an automatic cat feeder developed using an Arduino board. The system allows users to release cat food automatically by pressing a button to activate the device.
 
 Once activated, the system uses a servo motor to release a portion of food every 10 seconds, providing a simple and practical way to automate pet feeding.
 
 ### Project Purpose
 
-The main purpose of this project was to put into practice our knowledge of Arduino programming and the C/C++ programming language through the development of a functional prototype.
+The main purpose of this project was to put programming and electronics knowledge into practice through the development of a functional Arduino-based prototype.
 
-It allowed us to explore basic electronics, hardware interaction, and programming logic while creating a practical solution to an everyday problem.
+It provided an opportunity to explore basic electronics, hardware interaction, and programming logic while creating a practical solution to an everyday problem.
 
 ---
 
@@ -26,6 +26,6 @@ Após ser ligado, o sistema utiliza um servo motor para liberar uma porção de 
 
 ### Objetivo do Projeto
 
-O principal objetivo deste projeto foi colocar em prática nossos conhecimentos sobre programação com Arduino e a linguagem de programação C/C++, por meio do desenvolvimento de um protótipo funcional.
+O principal objetivo deste projeto foi colocar em prática conhecimentos de programação e eletrônica por meio do desenvolvimento de um protótipo funcional baseado em Arduino.
 
-Durante sua construção, tivemos a oportunidade de explorar conceitos básicos de eletrônica, interação com componentes físicos e lógica de programação, desenvolvendo uma solução prática para uma necessidade do cotidiano.
+O projeto possibilitou explorar conceitos básicos de eletrônica, interação com componentes físicos e lógica de programação, desenvolvendo uma solução prática para uma necessidade do cotidiano.
